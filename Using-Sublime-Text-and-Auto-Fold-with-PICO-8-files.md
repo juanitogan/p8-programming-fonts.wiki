@@ -5,7 +5,7 @@
 3. Click on the Auto Fold package to open File Explorer to the package location.
 4. Open `Auto Fold.sublime-package` as if it were a ZIP archive (it is) with something like 7-Zip.  (Or, follow the package instructions to find [the following file on GitHub](https://github.com/fermads/sublime-autofold/raw/master/AutoFold.sublime-settings).)
 5. Copy the `AutoFold.sublime-settings` file from the archive to the `Packages\User` folder in this same part of the tree.  (For me this is: `C:\Users\xxxx\AppData\Roaming\Sublime Text 3\Packages\User`)
-6. Edit and save that settings file to contain the lines I've added for PICO-8 (lines 16, 17, 26 -- and don't forget to add commas to lines 15 and 25) as seen here:
+6. Edit and save that settings file to contain the lines I've added for PICO-8 (lines 16, 17, and 26 -- and don't forget to add commas to lines 15 and 25) as seen here:
 
 ```python
 {
