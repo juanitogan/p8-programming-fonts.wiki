@@ -7,7 +7,7 @@
 5. Copy the `AutoFold.sublime-settings` file from the archive to the `Packages\User` folder in this same part of the tree.  (For me this is: `C:\Users\xxxx\AppData\Roaming\Sublime Text 3\Packages\User`)
 6. Edit and save that settings file to contain the lines I've added for PICO-8 (lines 16, 17, and 26 -- and don't forget to add commas to lines 15 and 25) as seen here:
 
-```python
+```js
 {
   "attributes" : [ // attributes to auto-fold
     "href",
