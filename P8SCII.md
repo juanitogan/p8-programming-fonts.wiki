@@ -1,7 +1,7 @@
 P8SCII is a custom form of [Extended ASCII](https://en.wikipedia.org/wiki/Extended_ASCII) developed for the [PICO-8 fantasy console](http://www.lexaloffle.com/pico-8.php) by Lexaloffle Games.
 
 ![P8SCII Character Set and P8SCII mapped to Windows 1252](https://github.com/juanitogan/p8-programming-fonts/blob/master/github-images/p8-charmap.png)
-<br>_P8SCII mapped to Windows 1252 (also the same mapping as ISO 8859-1, etc)._
+<br>_P8SCII mapped to Windows 1252 (also the same mapping for ISO 8859-1, etc)._
 
 ### Detail of Mapping P8SCII to Windows 1252
 | P8SCII<br>Decimal | Win1252<br>Decimal | | P8SCII<br>Hex | Win1252<br>Hex |
